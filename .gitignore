@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+*.user
+appsettings.Development.json
+
+# Node.js
+node_modules/
+dist/
+.env
+
+# Database
+*.db-shm
+*.db-wal
