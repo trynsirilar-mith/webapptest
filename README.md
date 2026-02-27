@@ -24,8 +24,7 @@
 
 ### 1. Backend (.NET 8)
 1. ไปที่โฟลเดอร์ `Backend`
-2. สั่งรัน Migration เพื่อสร้าง Database : dotnet ef database update
-3. สั่งรัน Project: dotnet run
+2. สั่งรัน Project: dotnet run
 
 ### 2. Frontend (Vue 3)
 1. ไปที่โฟลเดอร์ Frontend
